@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EasyDrive Rental | Contact</title>
+  <meta name="description" content="Contact EasyDrive Rental and send a booking request.">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Website header and main navigation -->
+  <header class="site-header">
+    <div class="container header-row">
+
+      <a class="brand" href="index.html">EasyDrive Rental</a>
+
+      <!-- Mobile menu button -->
+      <button
+        id="menu-button"
+        class="menu-button"
+        type="button"
+        aria-expanded="false"
+        aria-controls="main-menu">
+        Menu
+      </button>
+
+      <!-- Main navigation links -->
+      <nav id="main-menu" class="main-menu" aria-label="Main menu">
+        <a href="index.html">Home</a>
+        <a href="cars.html">Cars</a>
+        <a href="about.html">About</a>
+        <a class="active" href="contact.html">Contact</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- Main content of the Contact page -->
+  <main class="section">
+    <div class="container contact-grid">
+
+      <!-- Contact information -->
+      <section>
+        <h1>Contact us</h1>
+
+        <p>
+          <strong>Email:</strong>
+          <a href="mailto:easydrive@gmail.com">easydrive@gmail.com</a>
+        </p>
+
+        <p>
+          <strong>Phone:</strong>
+          <a href="tel:+96800000000">+968 0000 0000</a>
+        </p>
+
+        <p>
+          <strong>Pick-up points:</strong>
+          Muscat, Salalah and Sohar.
+        </p>
+      </section>
+
+      <!-- Customer booking request section -->
+      <section>
+        <h2>Booking request</h2>
+
+        <!-- Booking form -->
+        <form id="booking-form" novalidate>
+
+          <label for="name">Full name</label>
+          <input
+            id="name"
+            name="name"
+            type="text"
+            required>
+
+          <label for="email">Email</label>
+          <input
+            id="email"
+            name="email"
+            type="email"
+            required>
+
+          <label for="phone">Phone</label>
+          <input
+            id="phone"
+            name="phone"
+            type="tel"
+            required>
+
+          <label for="car">Car brand and model</label>
+          <select id="car" name="car" required>
+            <option value="">Choose a car</option>
+            <option>Toyota Yaris</option>
+            <option>Nissan Patrol</option>
+            <option>BMW 5 Series</option>
+          </select>
+
+          <label for="message">Message</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="4"></textarea>
+
+          <button class="button" type="submit">
+            Send request
+          </button>
+
+          <!-- Area for displaying form validation messages -->
+          <p
+            id="form-message"
+            class="form-message"
+            role="status"
+            aria-live="polite">
+          </p>
+
+        </form>
+
+        <!-- Privacy information -->
+        <div class="privacy">
+          <h3>Privacy note</h3>
+          <p>
+            This is a student website. The form checks your answers but does not send or save any data.
+          </p>
+        </div>
+
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Website footer -->
+  <footer>
+    <div class="container">
+      <p>
+        &copy; <span id="year">2026</span> EasyDrive Rental. Student project.
+      </p>
+    </div>
+  </footer>
+
+  <!-- External JavaScript file -->
+  <script src="main.js"></script>
+
+</body>
+
+</html>

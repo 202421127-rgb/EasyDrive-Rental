@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EasyDrive Rental | Cars</title>
+  <meta name="description" content="View Toyota, Nissan and BMW rental cars.">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Website header and main navigation -->
+  <header class="site-header">
+    <div class="container header-row">
+
+      <a class="brand" href="index.html">EasyDrive Rental</a>
+
+      <!-- Mobile menu button -->
+      <button
+        id="menu-button"
+        class="menu-button"
+        type="button"
+        aria-expanded="false"
+        aria-controls="main-menu">
+        Menu
+      </button>
+
+      <!-- Main navigation links -->
+      <nav id="main-menu" class="main-menu" aria-label="Main menu">
+        <a href="index.html">Home</a>
+        <a class="active" href="cars.html">Cars</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- Main content of the Cars page -->
+  <main class="section">
+    <div class="container">
+
+      <h1>Our cars</h1>
+
+      <p>
+        We offer three well-known car brands. Prices are sample prices for this student project.
+      </p>
+
+      <!-- List of available rental cars -->
+      <div class="three-columns car-list">
+
+        <!-- Toyota Yaris car details -->
+        <article class="card">
+          <p class="car-brand">Toyota</p>
+          <h2>Toyota Yaris</h2>
+          <p>Economy car</p>
+
+          <ul>
+            <li>5 seats</li>
+            <li>Automatic</li>
+            <li>OMR 12 per day</li>
+          </ul>
+
+          <a class="button" href="contact.html?car=Toyota%20Yaris">
+            Book Toyota
+          </a>
+        </article>
+
+        <!-- Nissan Patrol car details -->
+        <article class="card">
+          <p class="car-brand">Nissan</p>
+          <h2>Nissan Patrol</h2>
+          <p>SUV</p>
+
+          <ul>
+            <li>7 seats</li>
+            <li>Automatic</li>
+            <li>OMR 45 per day</li>
+          </ul>
+
+          <a class="button" href="contact.html?car=Nissan%20Patrol">
+            Book Nissan
+          </a>
+        </article>
+
+        <!-- BMW 5 Series car details -->
+        <article class="card">
+          <p class="car-brand">BMW</p>
+          <h2>BMW 5 Series</h2>
+          <p>Luxury car</p>
+
+          <ul>
+            <li>5 seats</li>
+            <li>Automatic</li>
+            <li>OMR 65 per day</li>
+          </ul>
+
+          <a class="button" href="contact.html?car=BMW%205%20Series">
+            Book BMW
+          </a>
+        </article>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- Website footer -->
+  <footer>
+    <div class="container">
+      <p>
+        &copy; <span id="year">2026</span> EasyDrive Rental. Student project.
+      </p>
+    </div>
+  </footer>
+
+  <!-- External JavaScript file -->
+  <script src="main.js"></script>
+
+</body>
+
+</html>
